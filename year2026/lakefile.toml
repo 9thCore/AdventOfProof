@@ -1,0 +1,10 @@
+name = "year2026"
+version = "0.1.0"
+defaultTargets = ["year2026"]
+
+[[lean_lib]]
+name = "Year2026"
+
+[[lean_exe]]
+name = "year2026"
+root = "Main"
